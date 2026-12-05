@@ -1,0 +1,131 @@
+{
+  "name": "genai-literacy-auditor",
+  "expertType": "team",
+  "version": "1.1.0",
+  "description": "Evidence-driven assessment team for WorkBuddy experts and expert teams: structural gate pre-check, sandbox smoke tests, 7-dimension rubric scoring (22/16/14/15/15/10/8), red-line vetting, and auditable reports with citations.",
+  "author": {
+    "name": "Xing Bu",
+    "email": "buxing@gdufe.edu.cn"
+  },
+  "agents": [
+    "./agents/genai-literacy-auditor-team-lead.md",
+    "./agents/engineering-qc.md",
+    "./agents/experience-reviewer.md",
+    "./agents/source-reviewer.md"
+  ],
+  "agentName": "genai-literacy-auditor-team-lead",
+  "teamInfo": {
+    "leadAgent": "genai-literacy-auditor-team-lead",
+    "memberAgents": [
+      "engineering-qc",
+      "experience-reviewer",
+      "source-reviewer"
+    ]
+  },
+  "skills": [
+    "./skills/submission-gate",
+    "./skills/code-smoke"
+  ],
+  "displayName": {
+    "en": "genai-literacy-auditor",
+    "zh": "智创素养审计官"
+  },
+  "profession": {
+    "en": "genai-literacy-auditor",
+    "zh": "智创素养审计官"
+  },
+  "displayDescription": {
+    "en": "Assesses WorkBuddy experts and expert teams: structural gate pre-check, sandbox smoke tests, evidence-based 7-dimension scoring, red-line vetting, and auditable assessment reports.",
+    "zh": "测评WorkBuddy专家与专家团：结构门禁、沙箱实测、七维证据化评分、红线甄别，输出可复核报告"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "10-ProjectQuality",
+  "defaultInitPrompt": {
+    "en": "Assess this submission: gate check, sandbox tests, 7-dimension scoring, auditable report.",
+    "zh": "请测评这份提交包：门禁+沙箱+七维评分，输出可复核报告。"
+  },
+  "plugin": "genai-literacy-auditor",
+  "tags": [
+    {
+      "en": "Rubric Grading",
+      "zh": "量表评分"
+    },
+    {
+      "en": "Evidence-Based",
+      "zh": "证据驱动"
+    },
+    {
+      "en": "Code Smoke Test",
+      "zh": "沙箱实测"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Assess this submission: gate check, sandbox tests, 7-dimension scoring, auditable report.",
+      "zh": "请测评这份提交包：门禁+沙箱+七维评分，输出可复核报告。"
+    },
+    {
+      "en": "Run gate and sandbox checks first, then score all 7 dimensions with key evidence.",
+      "zh": "请先跑门禁与沙箱实测列出判定，再给七维评分与关键证据。"
+    },
+    {
+      "en": "Summarize common weaknesses by dimension with prioritized improvements.",
+      "zh": "请按维度汇总本批共性失分点，给出改进建议与优先级。"
+    }
+  ],
+  "members": [
+    {
+      "id": "genai-literacy-auditor-team-lead",
+      "name": {
+        "en": "Assessment Lead",
+        "zh": "测评主编"
+      },
+      "profession": {
+        "en": "Assessment Editor-in-Chief",
+        "zh": "测评主编"
+      },
+      "avatar": "avatars/genai-literacy-auditor-team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "engineering-qc",
+      "name": {
+        "en": "Engineering QC",
+        "zh": "工程质检师"
+      },
+      "profession": {
+        "en": "Engineering QC Inspector",
+        "zh": "工程质检师"
+      },
+      "avatar": "avatars/engineering-qc.png",
+      "role": "member"
+    },
+    {
+      "id": "experience-reviewer",
+      "name": {
+        "en": "Experience Review",
+        "zh": "体验评审官"
+      },
+      "profession": {
+        "en": "Experience Review Officer",
+        "zh": "体验评审官"
+      },
+      "avatar": "avatars/experience-reviewer.png",
+      "role": "member"
+    },
+    {
+      "id": "source-reviewer",
+      "name": {
+        "en": "Source Review",
+        "zh": "溯源审查官"
+      },
+      "profession": {
+        "en": "Source Review Officer",
+        "zh": "溯源审查官"
+      },
+      "avatar": "avatars/source-reviewer.png",
+      "role": "member"
+    }
+  ],
+  "license": "MIT"
+}
